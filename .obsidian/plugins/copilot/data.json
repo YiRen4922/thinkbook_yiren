@@ -428,15 +428,6 @@
     {
       "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
       "info": {
-        "id": "opencode/mimo-v2.5-free",
-        "displayName": "OpenCode Zen/MiMo V2.5 Free"
-      },
-      "configuredModelId": "e6f0b3f1-bd8f-4a92-854b-27fc59e4cea6",
-      "configuredAt": 1789044627023
-    },
-    {
-      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
-      "info": {
         "id": "opencode/nemotron-3-ultra-free",
         "displayName": "OpenCode Zen/Nemotron 3 Ultra Free"
       },
@@ -577,6 +568,15 @@
       },
       "configuredModelId": "eb28a354-64b5-4393-8e38-a235dd04775c",
       "configuredAt": 1789045271928
+    },
+    {
+      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
+      "info": {
+        "id": "opencode/mimo-v2.6-flash-free",
+        "displayName": "OpenCode Zen/MiMo-V2.6-Flash Free"
+      },
+      "configuredModelId": "9dad11ec-50e5-487e-b68e-3a0fa8f3c09d",
+      "configuredAt": 1792758381485
     }
   ],
   "backends": {

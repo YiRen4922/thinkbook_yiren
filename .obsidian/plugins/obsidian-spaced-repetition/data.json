@@ -49,7 +49,7 @@
     "showContextInCards": true,
     "showIntervalInReviewButtons": true,
     "flashcardHeightPercentage": 59.95550611790878,
-    "flashcardWidthPercentage": 60,
+    "flashcardWidthPercentage": 59.93055555555556,
     "flashcardHeightPercentageMobile": 100,
     "flashcardWidthPercentageMobile": 100,
     "flashcardAgainText": "Again",
@@ -81,7 +81,10 @@
     "preferredLocale": "zh-cn"
   },
   "buryDate": "2026-09-22",
-  "buryList": [],
+  "buryList": [
+    "13fa635e5e833a",
+    "1672501aed2437"
+  ],
   "historyDeck": null,
   "scheduleData": {
     "version": 1,
