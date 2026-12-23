@@ -426,15 +426,6 @@
       "configuredAt": 1789044627013
     },
     {
-      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
-      "info": {
-        "id": "opencode/nemotron-3-ultra-free",
-        "displayName": "OpenCode/Nemotron 3 Ultra Free"
-      },
-      "configuredModelId": "bc1e37f3-3e28-44e2-95a6-5129d9617df7",
-      "configuredAt": 1789044627023
-    },
-    {
       "configuredModelId": "729c8320-c57a-4d8d-816f-72329abcf9d7",
       "providerId": "bb6e1f2f-b048-414b-a7ef-fb36b32397b8",
       "info": {
@@ -554,38 +545,11 @@
     {
       "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
       "info": {
-        "id": "opencode/beam-free",
-        "displayName": "OpenCode/Beam Free"
-      },
-      "configuredModelId": "ff659057-d2c7-4b91-b4ff-254a2aa51679",
-      "configuredAt": 1792840189128
-    },
-    {
-      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
-      "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
-        "displayName": "OpenCode/DeepSeek V4.1 Flash Free"
+        "displayName": "OpenCode/DeepSeek V4.1 Flash 1214 Free"
       },
       "configuredModelId": "83b65618-8cc9-4789-af5a-f0e1f5c2fb1f",
       "configuredAt": 1792840189133
-    },
-    {
-      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
-      "info": {
-        "id": "opencode/flint-40b-free",
-        "displayName": "OpenCode/Flint 40B Free"
-      },
-      "configuredModelId": "6e988a8a-edfd-477e-9215-e423b244ebb9",
-      "configuredAt": 1792840189133
-    },
-    {
-      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
-      "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "OpenCode/GLM-5.3-Flash Free"
-      },
-      "configuredModelId": "b62089c3-bd62-4b0f-a091-288ed970663b",
-      "configuredAt": 1792840189134
     },
     {
       "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
@@ -595,6 +559,51 @@
       },
       "configuredModelId": "f1791849-1dce-490e-9d0c-2daf61935ccb",
       "configuredAt": 1792840189135
+    },
+    {
+      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
+      "info": {
+        "id": "opencode/flint-v1.1-free",
+        "displayName": "OpenCode/Flint 1.1 Free"
+      },
+      "configuredModelId": "ca102c07-66b9-4809-9a5c-34829de08657",
+      "configuredAt": 1798045027182
+    },
+    {
+      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "OpenCode/Hy4 flash Free"
+      },
+      "configuredModelId": "18b777f1-9de5-485f-b737-dd54ba80a07d",
+      "configuredAt": 1798045027183
+    },
+    {
+      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
+      "info": {
+        "id": "opencode/iceman-free",
+        "displayName": "OpenCode/Iceman Free"
+      },
+      "configuredModelId": "88c65ca7-735f-4202-8f02-859a7a226bb4",
+      "configuredAt": 1798045027183
+    },
+    {
+      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
+      "info": {
+        "id": "opencode/muse-ember-1.1-free",
+        "displayName": "OpenCode/Muse Ember 1.1 Free"
+      },
+      "configuredModelId": "70010f82-503c-422d-ab4b-3dc9391efb52",
+      "configuredAt": 1798045027184
+    },
+    {
+      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "OpenCode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "f5fb851d-13bc-4dbf-97ea-068638bcadbc",
+      "configuredAt": 1798045027184
     }
   ],
   "backends": {
