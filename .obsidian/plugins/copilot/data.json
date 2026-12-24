@@ -573,7 +573,7 @@
       "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
       "info": {
         "id": "opencode/hy4-flash-free",
-        "displayName": "OpenCode/Hy4 flash Free"
+        "displayName": "OpenCode/Hy4.1 flash Free"
       },
       "configuredModelId": "18b777f1-9de5-485f-b737-dd54ba80a07d",
       "configuredAt": 1798045027183
@@ -594,15 +594,6 @@
         "displayName": "OpenCode/Muse Ember 1.1 Free"
       },
       "configuredModelId": "70010f82-503c-422d-ab4b-3dc9391efb52",
-      "configuredAt": 1798045027184
-    },
-    {
-      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
-      "info": {
-        "id": "opencode/subq-savant-1.4-free",
-        "displayName": "OpenCode/SubQ Savant 1.4 Free"
-      },
-      "configuredModelId": "f5fb851d-13bc-4dbf-97ea-068638bcadbc",
       "configuredAt": 1798045027184
     }
   ],
