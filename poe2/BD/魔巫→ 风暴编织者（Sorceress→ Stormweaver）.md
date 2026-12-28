@@ -12,3 +12,15 @@
 
 护盾天赋
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798222448021.webp)
+
+# 装备
+
+## 武器
+
+### 主武器组
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479558295.webp)
+
+### 副武器组
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479562258.webp)
+
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479785935.webp)
