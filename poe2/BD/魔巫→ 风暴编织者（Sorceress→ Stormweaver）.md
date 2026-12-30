@@ -26,3 +26,13 @@
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479785935.webp)
 
 
+## 戒指
+
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798639151457.webp)
+
+
+## 鞋子
+
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798640856025.webp)
+
+
