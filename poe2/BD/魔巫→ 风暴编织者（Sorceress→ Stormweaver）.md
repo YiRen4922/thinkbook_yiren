@@ -89,7 +89,15 @@ https://ycny9a5q426w.feishu.cn/wiki/AYSXw2c8MikhIzkOqOQc9s9dnpc
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479562258.webp)
 
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479785935.webp)
+65+61=126
+## 项链
 
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798729573988.webp)
+
+### 日耀项链
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798729758253.webp)
+
+日耀项链+T1精魂前缀=**65精魂**
 
 ## 戒指
 
