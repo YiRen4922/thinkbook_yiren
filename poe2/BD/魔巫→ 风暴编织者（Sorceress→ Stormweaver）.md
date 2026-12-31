@@ -19,7 +19,15 @@ https://ycny9a5q426w.feishu.cn/wiki/AYSXw2c8MikhIzkOqOQc9s9dnpc
 ## 构筑五
 
 https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c7-847f-27e1ba0ae3ca
+### 天赋
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746159823.webp)
 
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746204801.webp)
+
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746214764.webp)
+
+### 技能宝石，辅助宝石
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746855933.webp)
 
 # 属性
 
@@ -36,6 +44,39 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 # 技能
 
 ## 技能宝石
+### 冰霜新星
+
+### 寒霜爆
+
+### 冰墙
+
+### 元素祈求（激变）
+
+### 元素异常时释放（彗星落）
+
+### 魔力残片
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746433844.webp)
+
+魔力残片一定搭配大气魔力
+
+| 插槽  | 辅助技能 |
+| --- | ---- |
+| 1   | 大气魔力 |
+| 2   |      |
+| 3   |      |
+| 4   |      |
+| 5   |      |
+
+
+
+### 汲取元素
+
+
+
+### 
+
+
+
 
 ## 辅助技能宝石
 
@@ -87,14 +128,24 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798655841963.webp)
 
 
-### 主武器组
+### 主武器组（武器组 I ）
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479558295.webp)
 
-### 副武器组
+### 副武器组（武器组 II ）
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479562258.webp)
 
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479785935.webp)
-65+61=126
+
+## 手套
+
+### 蓝焰护腕
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798745479041.webp)
+
+优点有两点
+1. 将彗星落的火焰伤害转为冰霜伤害可以吃到**无视冰霜抗性**（来自**苍白王谕**的**高阶冰川亲和**）
+2. 冰霜伤害作用于易燃和点燃，可以更快的积攒能量（**元素异常状态时释放**和**元素祈求**）
+还有造价便宜
+
 ## 项链
 
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798729573988.webp)
@@ -117,9 +168,39 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 ## 护甲
 
 
+对护甲使用**艾德拉血瓶**，重铸，有概率获得，冰雪之心技能
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798743467019.webp)
+
+以下是对胸甲使用**艾德拉血瓶**可能获得的鲜血印记
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798743625683.webp)
+
+冰雪之心有**降低冻结阈值，冰缓在场敌人的效果**，十分有用
+
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798743428814.webp)
+
+
+# 珠宝
+
+## 苍白王谕
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798744632750.webp)
+
+苍白王谕可以有三条属性亲和（低阶，中阶，高阶）词缀
+>  **亲和词缀**
+> ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798744705506.webp)
+
+冰法最需要高级词缀中的**高阶冰川亲和**，可以**无视敌人冰霜抗性**
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798745153832.webp)
+
+另外还**有中阶极地亲和**，有额外乘区
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798745124273.webp)
+
+
+
 
 # 仓库页
 
-商人页，通货页，高级巨型仓库页
+购买商人页，通货页，高级巨型仓库页就够用
+
+> 高级巨型仓库页可作为商人页出售物品
 
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798733960184.webp)
