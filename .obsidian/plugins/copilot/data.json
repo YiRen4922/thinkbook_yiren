@@ -595,6 +595,15 @@
       },
       "configuredModelId": "70010f82-503c-422d-ab4b-3dc9391efb52",
       "configuredAt": 1798045027184
+    },
+    {
+      "providerId": "f7b8d081-6fb4-45ad-91ee-5a9fcc498e5b",
+      "info": {
+        "id": "opencode/crux-alpha-free",
+        "displayName": "OpenCode/Crux-Alpha Free"
+      },
+      "configuredModelId": "720c7e62-39c1-4385-8639-8d993436ac66",
+      "configuredAt": 1798690540217
     }
   ],
   "backends": {
