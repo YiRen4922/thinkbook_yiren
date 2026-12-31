@@ -16,6 +16,11 @@ https://ycny9a5q426w.feishu.cn/wiki/AYSXw2c8MikhIzkOqOQc9s9dnpc
 护盾天赋
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798222448021.webp)
 
+## 构筑五
+
+https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c7-847f-27e1ba0ae3ca
+
+
 # 属性
 
 ## 精魂
