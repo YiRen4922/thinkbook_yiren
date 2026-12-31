@@ -111,3 +111,10 @@ https://ycny9a5q426w.feishu.cn/wiki/AYSXw2c8MikhIzkOqOQc9s9dnpc
 
 ## 护甲
 
+
+
+# 仓库页
+
+商人页，通货页，高级巨型仓库页
+
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798733960184.webp)
