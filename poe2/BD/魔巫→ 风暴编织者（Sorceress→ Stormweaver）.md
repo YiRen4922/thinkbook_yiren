@@ -29,23 +29,22 @@ https://ycny9a5q426w.feishu.cn/wiki/AYSXw2c8MikhIzkOqOQc9s9dnpc
 	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659055722.webp)
 - [ ] 瑞佛的凶猛 
 	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659260014.webp)
-
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659449545.webp)
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659619178.webp)
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659824963.webp)
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659956335.webp)
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660045034.webp)
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660260580.webp)
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660331240.webp)
-
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660425872.webp)
+- [ ] 阿兹里的圣礼 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659449545.webp)
+- [ ] 卡哈塔的复苏 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659619178.webp)
+- [ ] 欺诈者碎片 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659824963.webp)
+- [ ] 沃拉娜的围城 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659956335.webp)
+- [ ] 莫丽根的洞察 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660045034.webp)
+- [ ] 塞维拉的恶意 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660260580.webp)
+- [ ] 兰拉之飓风 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660331240.webp)
+- [ ] 扎洛卡的反叛 
+	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660425872.webp)
 ## 惊魂宝石
 
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660935227.webp)
