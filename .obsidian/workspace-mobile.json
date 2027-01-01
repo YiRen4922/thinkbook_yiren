@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "poe2/BD/魔巫→ 风暴编织者（Sorceress→ Stormweaver）.md",
+                "file": "poe/BD.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "魔巫→ 风暴编织者（Sorceress→ Stormweaver）"
+              "title": "BD"
             }
           }
         ]
@@ -185,8 +185,8 @@
   },
   "active": "b18e4ecf02479e62",
   "lastOpenFiles": [
-    "poe/BD.md",
     "poe2/BD/魔巫→ 风暴编织者（Sorceress→ Stormweaver）.md",
+    "poe/BD.md",
     "poe2/性价比做装.md",
     "poe2/灌注.md",
     "考研/王道408/数据结构/6、图/7、有向无环图 (DAG) 问题/有向无环图描述表达式.md",
