@@ -152,6 +152,8 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 2. 冰霜伤害作用于易燃和点燃，可以更快的积攒能量（**元素异常状态时释放**和**元素祈求**）
 还有造价便宜
 
+### 卡迪甘的顿悟
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798797150832.webp)
 ## 项链
 
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798729573988.webp)
