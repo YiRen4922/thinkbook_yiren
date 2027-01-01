@@ -153,6 +153,7 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 还有造价便宜
 
 ### 卡迪甘的顿悟
+镶嵌之后，给单孔手套加一个珠宝镶嵌孔
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798797150832.webp)
 ## 项链
 
