@@ -135,6 +135,12 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479562258.webp)
 
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798479785935.webp)
+### 符文
+#### 女巫阿桑德拉的智慧符文（法杖或长杖:所有法术技能等级+1）
+![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798793235118.webp)
+
+
+
 
 ## 手套
 
