@@ -27,7 +27,7 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746214764.webp)
 
 ### 技能宝石，辅助宝石
-![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746855933.webp)
+![|270x220](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746855933.webp)
 
 # 属性
 
@@ -94,7 +94,7 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659824963.webp)
 - [ ] 沃拉娜的围城 
 	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798659956335.webp)
-- [ ] 莫丽根的洞察 
+- [x] 莫丽根的洞察 
 	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660045034.webp)
 - [ ] 塞维拉的恶意 
 	![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798660260580.webp)

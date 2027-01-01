@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "poe/BD.md",
+                "file": "poe2/BD/魔巫→ 风暴编织者（Sorceress→ Stormweaver）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BD"
+              "title": "魔巫→ 风暴编织者（Sorceress→ Stormweaver）"
             }
           }
         ]
@@ -185,8 +185,18 @@
   },
   "active": "b18e4ecf02479e62",
   "lastOpenFiles": [
-    "poe2/BD/魔巫→ 风暴编织者（Sorceress→ Stormweaver）.md",
     "poe/BD.md",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798746855933.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798746433844.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798746214764.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798746204801.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798746159823.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798745479041.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798745153832.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798745124273.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798744705506.webp",
+    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798744632750.webp",
+    "poe2/BD/魔巫→ 风暴编织者（Sorceress→ Stormweaver）.md",
     "poe2/性价比做装.md",
     "poe2/灌注.md",
     "考研/王道408/数据结构/6、图/7、有向无环图 (DAG) 问题/有向无环图描述表达式.md",
@@ -202,24 +212,14 @@
     "poe2/数值计算机制",
     "poe2/BD",
     "poe2",
-    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798222448021.webp",
-    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798221939917.webp",
-    "image/魔巫→ 风暴编织者（Sorceress→ Stormweaver）-1798040605349.webp",
-    "image/未命名-1798224245620.webp",
-    "image/其他-1792761886175.webp",
-    "image/其他-1792760283609.webp",
     "游戏王/魔女工艺.md",
     "poe",
-    "image/魔女工艺・书匠玛尔卡.png",
     "游戏王/四花缭乱之灵使.md",
     "游戏王/鲜花之女男爵小轴.md",
     "游戏王/原初之神 法拉 妥协.md",
-    "image/魔女工艺・消散.png",
-    "image/原初之神 法拉.png",
     "游戏王/闪刀姬.md",
     "游戏王/伟魔小轴.md",
     "游戏王/游戏王，拟声霍普卡组.md",
-    "image/bili_poster-1796503821723.png",
     "游戏王/红爹护航小轴.md",
     "image/四花缭乱之灵使.md",
     "other/未命名.canvas",
@@ -228,7 +228,6 @@
     "编程/C++/学习资料.md",
     "考研/张宇数学/例题/例题1.36 求 1的无穷次方型 的极限，多种方法.md",
     "BOOK/Effective Modern C++ (Scott Meyers).pdf",
-    "考研/王道408/数据结构/6、图/2、图的存储结构.md",
     "考研/张宇数学/微积分/一元函数微分",
     "考研/王道408/数据结构/5、树与二叉树/例题",
     "考研/王道408/数据结构/5、树与二叉树/6.并查集",
