@@ -84,10 +84,26 @@ https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798826950239.webp)
 
 
+
+
+
+
+
+
 ### 元素异常时释放（彗星落）
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798826839932.webp)
 #### 彗星落
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798827155268.webp)
+
+
+
+
+
+
+
+
+
+
 ### 魔力残片
 ![](../../image/魔巫→%20风暴编织者（Sorceress→%20Stormweaver）-1798746433844.webp)
 
